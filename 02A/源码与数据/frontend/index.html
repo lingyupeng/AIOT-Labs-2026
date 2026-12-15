@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>本地模型实验台</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="chat.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">⌁</span><span>本地模型实验台</span></div>
+    <button id="theme" class="quiet" type="button">深色模式</button>
+  </header>
+  <main class="layout">
+    <section class="workspace" aria-labelledby="chat-title">
+      <header class="section-top">
+        <h1 id="chat-title">模型对话</h1>
+        <button id="reset" class="quiet" type="button">新对话</button>
+      </header>
+      <div id="messages" class="messages" aria-label="对话记录">
+        <div id="empty" class="empty">
+          <h2>开始一段对话</h2>
+          <p>输入问题，观察本地模型逐段生成回复。</p>
+          <button id="example" class="quiet" type="button">介绍一下量子计算</button>
+        </div>
+      </div>
+      <div class="compose">
+        <p id="error" class="error" role="alert" hidden></p>
+        <form id="chat-form">
+          <label class="sr-only" for="prompt">输入消息</label>
+          <textarea id="prompt" rows="2" placeholder="输入你的问题…"></textarea>
+          <button id="send" class="primary" type="submit">发送</button>
+        </form>
+        <p id="status" class="hint" role="status">Enter 发送 · Shift + Enter 换行</p>
+      </div>
+    </section>
+    <aside class="settings" aria-labelledby="settings-title">
+      <h2 id="settings-title">推理设置</h2>
+      <dl class="model">
+        <dt>本地模型</dt><dd>Qwen3.5-0.8B</dd>
+        <dt>量化格式</dt><dd>Q4_K_M</dd>
+      </dl>
+      <label class="setting" for="temperature">
+        <span>随机性</span><output id="temperature-value" for="temperature">0.7</output>
+        <input type="range" id="temperature" min="0" max="1" step="0.1" value="0.7">
+        <small>Temperature</small>
+      </label>
+      <label class="setting limit" for="max-tokens">
+        <span>最大生成长度</span>
+        <input type="number" id="max-tokens" min="1" max="2048" step="1" value="256" required>
+        <small>Max tokens</small>
+      </label>
+    </aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+:root {
+  color-scheme: light;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: #1d322e; background: #f2efe7; accent-color: #245e50;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.top {
+  padding: 0 max(22px, calc((100vw - 1120px) / 2)); min-height: 75px;
+  border-bottom: 1px solid #cdd4c9; display: flex; align-items: center;
+  justify-content: space-between; gap: 16px;
+}
+.brand { color: #1d322e; text-decoration: none; font-weight: 800; font-size: 25px; }
+.brand span { margin-left: 12px; font-size: 12px; font-weight: 600; color: #495f58; }
+.connection { font-size: 13px; white-space: nowrap; }
+.connection::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; background: #9e503a; }
+.connection[data-ready="true"]::before { background: #217054; }
+main { max-width: 1164px; margin: 42px auto; padding: 0 22px; display: grid; grid-template-columns: minmax(230px, .75fr) minmax(0, 2fr); gap: 24px; }
+.controls { padding: 30px; background: #dce8d9; border: 1px solid #cadaca; border-radius: 17px; align-self: start; }
+.mark { display: flex; height: 34px; align-items: center; gap: 4px; }
+.mark i { display: block; background: #245e50; width: 4px; border-radius: 5px; height: 16px; }
+.mark i:nth-child(2n) { height: 24px; }
+.mark i:nth-child(3) { height: 33px; }
+h1 { font-size: clamp(28px, 4vw, 47px); font-weight: 750; letter-spacing: -.06em; margin: 22px 0 6px; }
+.controls p { margin: 0; font-size: 14px; color: #39554a; line-height: 1.7; }
+.settings { display: grid; gap: 11px; border-top: 1px solid #b9c9ba; margin-top: 36px; padding-top: 23px; font-size: 13px; }
+.settings label { display: flex; align-items: center; justify-content: space-between; }
+.settings output { font-variant-numeric: tabular-nums; }
+.settings input[type="range"] { width: 100%; margin: 0 0 8px; }
+.settings .auto { justify-content: start; gap: 8px; }
+.dialogue { min-width: 0; border: 1px solid #d4d8cd; border-radius: 17px; background: #fffdf8; }
+.dialogue-header { padding: 18px 22px; border-bottom: 1px solid #e0e1d8; display: flex; justify-content: space-between; align-items: center; }
+h2 { margin: 0; font-size: 17px; }
+button, input { font: inherit; }
+button { padding: 9px 14px; color: #234137; background: #edf1e7; border: 1px solid #d3ded3; border-radius: 10px; cursor: pointer; }
+button:disabled { cursor: default; opacity: .46; }
+button:focus-visible, input:focus-visible { outline: 2px solid #2b755f; outline-offset: 2px; }
+.messages { height: clamp(230px, 46vh, 550px); padding: 20px 22px; overflow: auto; display: flex; flex-direction: column; gap: 16px; }
+.messages:empty::before { content: "对话会显示在这里"; color: #52635a; font-size: 14px; }
+.message { align-self: start; max-width: 88%; border-radius: 12px; background: #eef2e9; padding: 11px 14px; }
+.message.user { align-self: end; background: #dce8d9; }
+.message strong { display: block; font-size: 12px; color: #52635a; margin-bottom: 4px; }
+.message p { margin: 0; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.message audio { display: block; width: min(245px, 100%); margin-top: 10px; height: 38px; }
+.feedback { min-height: 35px; padding: 0 22px 9px; font-size: 13px; color: #3e5650; }
+.feedback.error { color: #8b3727; }
+form { padding: 15px 22px; border-top: 1px solid #e0e1d8; display: flex; gap: 9px; }
+form input { flex: 1; min-width: 40px; border: 1px solid #c5d3c8; border-radius: 10px; padding: 10px; background: #fffdf8; }
+#send { background: #255d50; color: #fff; }
+.record[aria-pressed="true"] { background: #8e4035; color: #fff; }
+@media (max-width: 690px) {
+  main { grid-template-columns: 1fr; gap: 12px; margin: 15px auto; padding: 0 12px; }
+  .top { padding: 0 15px; min-height: 60px; }
+  .controls { padding: 17px; }
+  .mark { display: none; }
+  h1 { margin: 0 0 5px; }
+  .settings { margin-top: 13px; padding-top: 10px; grid-template-columns: 1fr 1fr; align-items: center; }
+  .settings input[type="range"] { margin-bottom: 0; }
+  .dialogue-header, form { padding: 12px; }
+  .messages { padding: 12px; }
+  .feedback { padding-inline: 12px; }
+}

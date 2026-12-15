@@ -1,0 +1,9 @@
+flask
+requests
+python-dotenv
+pillow
+numpy
+psutil
+openai-whisper
+imageio-ffmpeg
+playwright

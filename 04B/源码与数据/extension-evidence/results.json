@@ -1,0 +1,115 @@
+{
+  "personas": [
+    {
+      "role": "小甜",
+      "label": "小甜 · 平静",
+      "reply": "我是小甜呀！云是空气里的水蒸气遇冷变成的小水滴，飘在天上就变成云啦。"
+    },
+    {
+      "role": "老陈",
+      "label": "老陈 · 平静",
+      "reply": "我是老陈。云是空气受热膨胀上升，遇冷后凝结成小水滴或冰晶形成的。"
+    },
+    {
+      "role": "豆豆",
+      "label": "豆豆 · 平静",
+      "reply": "我是豆豆。\n云是空气里的小水珠，像棉花糖一样飘着。"
+    },
+    {
+      "role": "说书人",
+      "label": "说书人 · 平静",
+      "reply": "话说在下乃是个说书人。云是天上水汽遇冷凝结成的小水珠，飘浮在空中形成的。"
+    }
+  ],
+  "emotion": [
+    {
+      "profile": "小甜 · 平静 · 190 语速 · +0.5 半音",
+      "duration": 3.888,
+      "bytes": 15596
+    },
+    {
+      "profile": "小甜 · 开心 · 213 语速 · +2.3 半音",
+      "duration": 3.528,
+      "bytes": 14156
+    },
+    {
+      "profile": "小甜 · 低落 · 167 语速 · -0.7 半音",
+      "duration": 4.176,
+      "bytes": 16748
+    }
+  ],
+  "voice_rounds": [
+    {
+      "role": "小甜",
+      "round": 1,
+      "recognized": "请说出一年里的四个季节",
+      "recognition": 689,
+      "model": 610,
+      "tts": 636,
+      "server_total": 1935,
+      "browser_total": 1954
+    },
+    {
+      "role": "小甜",
+      "round": 2,
+      "recognized": "请说出一年里的四个季节",
+      "recognition": 640,
+      "model": 659,
+      "tts": 653,
+      "server_total": 1953,
+      "browser_total": 1964
+    },
+    {
+      "role": "小甜",
+      "round": 3,
+      "recognized": "请说出一年里的四个季节",
+      "recognition": 658,
+      "model": 704,
+      "tts": 673,
+      "server_total": 2035,
+      "browser_total": 2048
+    },
+    {
+      "role": "老陈",
+      "round": 1,
+      "recognized": "请说出一年里的四个季节",
+      "recognition": 634,
+      "model": 239,
+      "tts": 469,
+      "server_total": 1343,
+      "browser_total": 1353
+    },
+    {
+      "role": "老陈",
+      "round": 2,
+      "recognized": "请说出一年里的四个季节",
+      "recognition": 676,
+      "model": 274,
+      "tts": 470,
+      "server_total": 1420,
+      "browser_total": 1429
+    },
+    {
+      "role": "老陈",
+      "round": 3,
+      "recognized": "请说出一年里的四个季节",
+      "recognition": 644,
+      "model": 260,
+      "tts": 447,
+      "server_total": 1352,
+      "browser_total": 1364
+    }
+  ],
+  "isolation": {
+    "laochen": "不知道。",
+    "xiaotian": "青禾九七！记住了，以后我就这样叫你啦。",
+    "xiaotian_after_reset": "不知道呀。不过你可以叫我小甜哦。",
+    "laochen_messages_after_xiaotian_reset": 4
+  },
+  "auto_emotion": {
+    "label": "小甜 · 开心",
+    "reply": "太好了，恭喜你！"
+  },
+  "doudou_before_prompt_fix": "我是豆豆！云是空气宝宝变胖了，飘到天上变成的棉花糖哦。",
+  "legacy_history": "旧版历史只在默认角色小甜可见"
+}

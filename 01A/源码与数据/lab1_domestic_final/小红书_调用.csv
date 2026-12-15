@@ -1,0 +1,11 @@
+﻿平台,接口,查询,状态,请求ID,标价_CNY,采集时间
+小红书,xiaohongshu/search-note/v2,ESP32 便携 真实使用 续航,0,,0.15,2026-12-01T02:01:41+08:00
+小红书,xiaohongshu/search-note/v2,小智AI 电子吧唧 使用体验,0,,0.15,2026-12-01T02:01:53+08:00
+小红书,xiaohongshu/search-note/v2,ESP32 功耗 电池 实测,0,,0.15,2026-12-01T02:02:00+08:00
+小红书,xiaohongshu/search-note/v2,ESP32-S3 屏幕 外壳 调试,ConnectionResetError,,0.15,2026-12-01T02:02:11+08:00
+小红书,xiaohongshu/get-note-comment/v2,6aceff44000000000a026790,0,,0.15,2026-12-01T02:02:15+08:00
+小红书,xiaohongshu/get-note-comment/v2,67dbd572000000001b03d11d,0,,0.15,2026-12-01T02:02:22+08:00
+小红书,xiaohongshu/get-note-comment/v2,6aec39f4000000001503eb2f,0,,0.15,2026-12-01T02:02:30+08:00
+小红书,xiaohongshu/get-note-comment/v2,6a9e5c3b00000000110349e4,SSLEOFError,,0.15,2026-12-01T02:02:36+08:00
+小红书,xiaohongshu/get-note-comment/v2,6affdda3000000002a00f4d1,0,,0.15,2026-12-01T02:02:41+08:00
+小红书,xiaohongshu/get-note-comment/v2,68de0bd7000000000301a18e,0,,0.15,2026-12-01T02:02:47+08:00

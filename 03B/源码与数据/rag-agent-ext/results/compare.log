@@ -1,0 +1,15 @@
+{'mode': 'wiki', 'hits': [], 'count': 10, 'seconds': 5.926, 'answer': 'llama.cpp 常用启动参数包括：-m 选择 GGUF 模型文件，--host 设置监听地址，--port 设置端口，-c 指定上下文长度，-ngl 指定卸载到 GPU 的层数。实验三在 127.0.0.1:8080 运行 Qwen3.5-2B，通过 /v1/chat/completions 生成回答。来源：知识库 Wiki 全文', 'finish': 'stop'}
+{'mode': 'graph', 'hits': ['llama.cpp'], 'count': 8, 'seconds': 2.082, 'answer': '常用启动参数包括：--host 指定服务器地址（127.0.0.1），--port 指定端口（8080）。这些参数用于配置 llama.cpp 服务，确保其正确运行并访问。来源：一跳子图。', 'finish': 'stop'}
+{'mode': 'vector', 'hits': ['course-1', 'course-2', 'npm-13960'], 'count': 3, 'seconds': 3.795, 'answer': 'llama.cpp 常用启动参数包括：-m 选择 GGUF 模型文件，--host 设置监听地址，--port 设置端口，-c 指定上下文长度，-ngl 指定卸载到 GPU 的层数。实验三在 127.0.0.1:8080 运行 Qwen3.5-2B，通过 /v1/chat/completions 生成回答。来源：course-1。', 'finish': 'stop'}
+{'mode': 'wiki', 'hits': [], 'count': 10, 'seconds': 1.691, 'answer': '根据资料，郭熙《早春图》的本幅尺寸为 158.3x108.1 公分，质地为本幅绢。来源：知识库 Wiki 全文。', 'finish': 'stop'}
+{'mode': 'graph', 'hits': ['早春图', '郭熙'], 'count': 8, 'seconds': 1.026, 'answer': '郭熙《早春图》本幅尺寸为 158.3x108.1，质地为绢。来源：一跳子图。', 'finish': 'stop'}
+{'mode': 'vector', 'hits': ['npm-47', 'npm-1222', 'npm-1275'], 'count': 3, 'seconds': 1.677, 'answer': '宋郭熙《早春图》本幅尺寸为 158.3x108.1 公分，材质为绢。来源：npm-47。', 'finish': 'stop'}
+{'mode': 'wiki', 'hits': [], 'count': 10, 'seconds': 2.391, 'answer': '主题涵盖本地推理模型参数、本地 RAG 系统架构及宋画艺术信息。模型参数涉及 GGUF 模型、上下文长度与 GPU 层数；RAG 系统包含文档加载、分块、向量编码、检索及提示模板；艺术信息则覆盖宋画品名、作者、尺寸、材质、主题、技法及创作时间等。来源：知识库 Wiki 全文。', 'finish': 'stop'}
+{'mode': 'graph-global', 'hits': [], 'count': 6, 'seconds': 1.911, 'answer': '主题一：本地部署与 RAG 系统。主题二：北宋山水画《谿山行旅图》。主题三：南宋人物画《秋浦归渔图》。主题四：南宋山水画《西湖柳艇圖》。主题五：郭熙山水画作品。来源：图谱社区摘要。', 'finish': 'stop'}
+{'mode': 'vector', 'hits': ['course-2', 'course-1', 'npm-47'], 'count': 3, 'seconds': 1.075, 'answer': '主题涵盖山水、春景、技法及作者信息。来源：course-2。', 'finish': 'stop'}
+{'mode': 'wiki', 'hits': [], 'count': 10, 'seconds': 3.975, 'answer': '本地 RAG 系统需以下组件：\n1. 文档加载器：读取馆藏文本。\n2. 分块器：将长文切成片段。\n3. 嵌入模型（如 all-MiniLM-L6-v2）：将片段和问题编码为向量。\n4. 向量库：保存向量和出处。\n5. 检索器：取相近的三个片段。\n6. 提示模板：拼接问题与证据，约束模型在资料不足时拒答。\n7. 本地语言模型：根据提示生成带出处的答案。\n\n来源：知识库 Wiki 全文', 'finish': 'stop'}
+{'mode': 'graph-global', 'hits': [], 'count': 6, 'seconds': 2.615, 'answer': '本地 RAG 系统需包含文档加载器、分块器、嵌入模型、向量库、检索器、提示模板及约束模型。文档加载器负责读取文本；分块器将文档切分为片段；嵌入模型将文本转化为向量；向量库存储向量数据；检索器根据问题匹配相关片段；提示模板指导生成；约束模型确保回答合规。来源：图谱社区摘要。', 'finish': 'stop'}
+{'mode': 'vector', 'hits': ['course-2', 'course-1', 'npm-1222'], 'count': 3, 'seconds': 4.679, 'answer': '本地 RAG 系统需包含文档加载器、分块器、嵌入模型、向量库、检索器及提示模板。文档加载器读取文本，分块器将其切分为片段；嵌入模型（如 all-MiniLM-L6-v2）将片段和问题编码为向量；向量库存储向量及出处，检索器从中选取相近片段。提示模板用于拼接问题与证据，约束模型在资料不足时拒答。本地推理通过 llama.cpp 的 llama-server 运行，常用参数包括 -m 选 GGUF 模型、--host 设地址、--port 设端口、-c 设上下文长度、-ngl 设 GPU 层数。实验三在 127.0.0.1:8080 运行 Qwen3.5-2B 模型，通过 /v1/chat/completions 接口生成答案。来源：course-2。', 'finish': 'stop'}
+{'mode': 'wiki', 'hits': [], 'count': 10, 'seconds': 1.684, 'answer': '资料中未找到关于“量子纠缠”的定义或相关参数。抱歉，资料中未找到该问题的相关答案。', 'finish': 'stop'}
+{'mode': 'graph', 'hits': [], 'count': 0, 'seconds': 0.0, 'answer': '抱歉，资料中未找到该问题的相关答案。', 'finish': 'no_match'}
+{'mode': 'vector', 'hits': ['npm-1275', 'course-2', 'npm-13960'], 'count': 3, 'seconds': 1.224, 'answer': '抱歉，资料中未找到该问题的相关答案。', 'finish': 'stop'}

@@ -1,0 +1,61 @@
+﻿平台,接口,查询,状态,请求ID,标价_CNY,采集时间
+淘宝,taobao/search-item-list/v1,ESP32 便携 温湿度 传感器 成品,0,,0.20,2026-12-01T02:01:43+08:00
+淘宝,taobao/get-item-detail/v2,40428303621,0,,0.15,2026-12-01T02:01:47+08:00
+淘宝,taobao/get-item-detail/v2,976500024381,0,,0.15,2026-12-01T02:01:59+08:00
+淘宝,taobao/get-item-detail/v2,40477596003,0,,0.15,2026-12-01T02:02:16+08:00
+淘宝,taobao/get-item-detail/v2,673438022687,0,,0.15,2026-12-01T02:02:27+08:00
+淘宝,taobao/get-item-detail/v2,1089874435189,0,,0.15,2026-12-01T02:02:40+08:00
+淘宝,taobao/get-item-detail/v2,40444674032,0,,0.15,2026-12-01T02:02:52+08:00
+淘宝,taobao/get-item-detail/v2,1080742525668,TimeoutError,,0.15,2026-12-01T02:03:05+08:00
+淘宝,taobao/get-item-detail/v2,947822751588,0,,0.15,2026-12-01T02:03:33+08:00
+淘宝,taobao/get-item-detail/v2,40450718653,0,,0.15,2026-12-01T02:03:46+08:00
+淘宝,taobao/get-item-detail/v2,646855853502,0,,0.15,2026-12-01T02:04:03+08:00
+淘宝,taobao/search-item-list/v1,ESP32 手表 可穿戴,0,,0.20,2026-12-01T02:04:06+08:00
+淘宝,taobao/get-item-detail/v2,671728051437,0,,0.15,2026-12-01T02:04:10+08:00
+淘宝,taobao/get-item-detail/v2,807966695548,0,,0.15,2026-12-01T02:04:20+08:00
+淘宝,taobao/get-item-detail/v2,633892246271,0,,0.15,2026-12-01T02:04:29+08:00
+淘宝,taobao/get-item-detail/v2,645799885310,0,,0.15,2026-12-01T02:04:39+08:00
+淘宝,taobao/get-item-detail/v2,1014715445574,TimeoutError,,0.15,2026-12-01T02:04:55+08:00
+淘宝,taobao/get-item-detail/v2,1024384584239,TimeoutError,,0.15,2026-12-01T02:05:21+08:00
+淘宝,taobao/get-item-detail/v2,1074270928461,TimeoutError,,0.15,2026-12-01T02:05:47+08:00
+淘宝,taobao/get-item-detail/v2,1075485190960,TimeoutError,,0.15,2026-12-01T02:06:13+08:00
+淘宝,taobao/get-item-detail/v2,1088193819328,TimeoutError,,0.15,2026-12-01T02:06:39+08:00
+淘宝,taobao/get-item-detail/v2,1100470445907,TimeoutError,,0.15,2026-12-01T02:07:05+08:00
+淘宝,taobao/search-item-list/v1,ESP32-S3 摄像头 便携,0,,0.20,2026-12-01T02:07:32+08:00
+淘宝,taobao/get-item-detail/v2,1064622726224,0,,0.15,2026-12-01T02:07:34+08:00
+淘宝,taobao/get-item-detail/v2,1068079738368,TimeoutError,,0.15,2026-12-01T02:07:37+08:00
+淘宝,taobao/get-item-detail/v2,1101197816423,TimeoutError,,0.15,2026-12-01T02:08:03+08:00
+淘宝,taobao/get-item-detail/v2,1104521688205,TimeoutError,,0.15,2026-12-01T02:08:29+08:00
+淘宝,taobao/get-item-detail/v2,922955131762,0,,0.15,2026-12-01T02:08:56+08:00
+淘宝,taobao/get-item-detail/v2,937486111979,0,,0.15,2026-12-01T02:09:03+08:00
+淘宝,taobao/get-item-detail/v2,963336394888,TimeoutError,,0.15,2026-12-01T02:09:14+08:00
+淘宝,taobao/get-item-detail/v2,972098430536,0,,0.15,2026-12-01T02:09:39+08:00
+淘宝,taobao/get-item-detail/v2,1013208956403,0,,0.15,2026-12-01T02:09:49+08:00
+淘宝,taobao/search-item-list/v1,nRF52840 可穿戴 开发板,0,,0.20,2026-12-01T02:09:59+08:00
+淘宝,taobao/get-item-detail/v2,1095831851004,TimeoutError,,0.15,2026-12-01T02:10:04+08:00
+淘宝,taobao/get-item-detail/v2,1098937628185,TimeoutError,,0.15,2026-12-01T02:10:30+08:00
+淘宝,taobao/get-item-detail/v2,1098939196299,TimeoutError,,0.15,2026-12-01T02:10:56+08:00
+淘宝,taobao/search-item-list/v1,ESP32 锂电 数据记录 开发板,0,,0.20,2026-12-01T02:11:22+08:00
+淘宝,taobao/get-item-detail/v2,724748055478,0,,0.15,2026-12-01T02:11:25+08:00
+淘宝,taobao/get-item-detail/v2,1049448511088,0,,0.15,2026-12-01T02:11:28+08:00
+淘宝,taobao/get-item-sale/v1,1004624092970,301,,0.15,2026-12-01T02:11:39+08:00
+淘宝,taobao/get-item-sale/v1,1010642681496,301,,0.15,2026-12-01T02:11:49+08:00
+淘宝,taobao/get-item-sale/v1,1013100322808,301,,0.15,2026-12-01T02:12:06+08:00
+淘宝,taobao/get-item-sale/v1,1013208956403,301,,0.15,2026-12-01T02:12:23+08:00
+淘宝,taobao/get-item-sale/v1,1017887872602,301,,0.15,2026-12-01T02:12:34+08:00
+淘宝,taobao/get-item-sale/v1,1020367591716,301,,0.15,2026-12-01T02:12:43+08:00
+淘宝,taobao/get-item-sale/v1,1029564960779,301,,0.15,2026-12-01T02:12:53+08:00
+淘宝,taobao/get-item-sale/v1,1049448511088,301,,0.15,2026-12-01T02:13:02+08:00
+淘宝,taobao/get-item-sale/v1,1051325032108,301,,0.15,2026-12-01T02:13:12+08:00
+淘宝,taobao/get-item-sale/v1,1057527373993,301,,0.15,2026-12-01T02:13:21+08:00
+淘宝,taobao/get-item-comment/v3,1004624092970,0,,0.20,2026-12-01T02:13:31+08:00
+淘宝,taobao/get-item-comment/v3,1010642681496,0,,0.20,2026-12-01T02:13:34+08:00
+淘宝,taobao/get-item-comment/v3,1013208956403,0,,0.20,2026-12-01T02:13:42+08:00
+淘宝,taobao/get-item-comment/v3,1017887872602,0,,0.20,2026-12-01T02:13:47+08:00
+淘宝,taobao/get-item-comment/v3,1019725511535,0,,0.20,2026-12-01T02:13:54+08:00
+淘宝,taobao/get-item-detail/v2,1049448511088,0,,0.15,2026-12-01T02:15:29+08:00
+淘宝,taobao/search-item-list/v1,XIAO nRF52840 Sense 开发板,0,,0.20,2026-12-01T02:15:33+08:00
+淘宝,taobao/get-item-detail/v2,668155097186,0,,0.15,2026-12-01T02:15:37+08:00
+淘宝,taobao/get-item-detail/v2,1055358958507,0,,0.15,2026-12-01T02:15:49+08:00
+淘宝,taobao/get-item-detail/v2,1060561956154,0,,0.15,2026-12-01T02:16:00+08:00
+淘宝,taobao/get-item-detail/v2,1059792928914,0,,0.15,2026-12-01T02:16:09+08:00

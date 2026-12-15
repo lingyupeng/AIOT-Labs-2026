@@ -1,0 +1,18 @@
+﻿平台,接口,查询,状态,请求ID,标价_CNY,采集时间
+B站,bilibili/search-video/v2,ESP32 便携 续航 实测,0,,0.10,2026-12-01T02:01:42+08:00
+B站,bilibili/search-video/v2,ESP32 小智 实机 配网 音频,0,,0.10,2026-12-01T02:01:55+08:00
+B站,bilibili/search-video/v2,ESP32 低功耗 电流 实测,0,,0.10,2026-12-01T02:01:58+08:00
+B站,bilibili/search-video/v2,ESP32 S3 摄像头 实测,0,,0.10,2026-12-01T02:02:02+08:00
+B站,bilibili/get-video-comment/v2,113396028539819,0,,0.10,2026-12-01T02:02:04+08:00
+B站,bilibili/get-video-comment/v2,114749312339830,0,,0.10,2026-12-01T02:02:08+08:00
+B站,bilibili/get-video-comment/v2,204662966,TimeoutError,,0.10,2026-12-01T02:02:12+08:00
+B站,bilibili/get-video-comment/v2,394607308,0,,0.10,2026-12-01T02:02:39+08:00
+B站,bilibili/get-video-comment/v2,907223718,0,,0.10,2026-12-01T02:02:45+08:00
+B站,bilibili/get-video-comment/v2,114352732509896,0,,0.10,2026-12-01T02:03:03+08:00
+B站,bilibili/get-video-comment/v2,117688881907980,0,,0.10,2026-12-01T02:03:15+08:00
+B站,bilibili/get-video-comment/v2,1156345566,TimeoutError,,0.10,2026-12-01T02:03:27+08:00
+B站,bilibili/get-video-comment/v2,116458289896383,0,,0.10,2026-12-01T02:04:04+08:00
+B站,bilibili/get-video-comment/v2,115019106750038,0,,0.10,2026-12-01T02:04:09+08:00
+B站,bilibili/get-video-comment/v2,114375029424183,0,,0.10,2026-12-01T02:04:18+08:00
+B站,bilibili/get-video-comment/v2,115672226990869,0,,0.10,2026-12-01T02:04:23+08:00
+B站,bilibili/get-video-comment/v2,871535034,0,,0.10,2026-12-01T02:04:27+08:00

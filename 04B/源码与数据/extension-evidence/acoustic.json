@@ -1,0 +1,17 @@
+{
+  "emotion-happy": {
+    "duration_seconds": 3.528,
+    "median_f0_hz": 293.6,
+    "voiced_frames": 230
+  },
+  "emotion-neutral": {
+    "duration_seconds": 3.888,
+    "median_f0_hz": 262.3,
+    "voiced_frames": 245
+  },
+  "emotion-sad": {
+    "duration_seconds": 4.176,
+    "median_f0_hz": 242.4,
+    "voiced_frames": 264
+  }
+}

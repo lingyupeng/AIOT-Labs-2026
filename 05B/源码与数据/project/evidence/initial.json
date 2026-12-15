@@ -1,0 +1,82 @@
+[
+  [
+    "最右下角的六位数字是什么？只答数字。",
+    "836291",
+    {
+      "image_size": "tiny",
+      "response": "05",
+      "response_time": 0.2714
+    },
+    {
+      "answer": "1000",
+      "image_size": "tiny",
+      "response": "1000",
+      "response_time": 0.5894,
+      "trace": []
+    }
+  ],
+  [
+    "右下浅灰框内 SAMPLE 下方的字母数字编号是什么？只答编号。",
+    "K7P42",
+    {
+      "image_size": "tiny",
+      "response": "K7P42",
+      "response_time": 0.3355
+    },
+    {
+      "answer": "K7P42",
+      "image_size": "tiny",
+      "response": "K7P42",
+      "response_time": 0.6323,
+      "trace": []
+    }
+  ],
+  [
+    "左上浅灰框里有几个红色圆形？只答数字。",
+    "4",
+    {
+      "image_size": "tiny",
+      "response": "4",
+      "response_time": 0.2484
+    },
+    {
+      "answer": "4",
+      "image_size": "tiny",
+      "response": "4",
+      "response_time": 0.5746,
+      "trace": []
+    }
+  ],
+  [
+    "右上浅灰框内的三角形是什么颜色？",
+    "绿",
+    {
+      "image_size": "tiny",
+      "response": "绿色",
+      "response_time": 0.2627
+    },
+    {
+      "answer": "绿色",
+      "image_size": "tiny",
+      "response": "绿色",
+      "response_time": 0.7141,
+      "trace": []
+    }
+  ],
+  [
+    "左下框内蓝色正方形在橙色圆形的左边还是右边？",
+    "左",
+    {
+      "image_size": "tiny",
+      "response": "左边。",
+      "response_time": 0.2832
+    },
+    {
+      "answer": "左边",
+      "image_size": "tiny",
+      "response": "左边",
+      "response_time": 0.6984,
+      "trace": []
+    }
+  ]
+]

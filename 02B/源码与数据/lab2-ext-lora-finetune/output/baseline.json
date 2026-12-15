@@ -1,0 +1,50 @@
+[
+  {
+    "q": "你好，请用一句话介绍你自己。",
+    "a": "我是 Qwen3.5，由通义实验室自主研发的超大规模语言模型，基于 Transformer 架构设计，旨在提供高效、准确且富有创造性的智能服务。",
+    "row": null,
+    "finish": "stop"
+  },
+  {
+    "q": "提供0.25%的十进制等价值。",
+    "a": "0.25% 的十进制等价值是 0.0025。",
+    "row": 20,
+    "finish": "stop"
+  },
+  {
+    "q": "分类给定的动物列表。\n输入：大象，蜘蛛，奶牛。",
+    "a": "- 大象：哺乳动物\n- 蜘蛛：节肢动物\n- 奶牛：哺乳动物",
+    "row": 12,
+    "finish": "stop"
+  },
+  {
+    "q": "给定一个国家列表，查找它们各自的首都。\n输入：波兰，德国",
+    "a": "波兰的首都是华沙，德国的首都是柏林。",
+    "row": 84,
+    "finish": "stop"
+  },
+  {
+    "q": "嗨，只是想让您知道我已经收到演示文稿了！ \n（改为更正式的语气）",
+    "a": "您好，我已收到演示文稿。",
+    "row": 26,
+    "finish": "stop"
+  },
+  {
+    "q": "水的沸点是多少？高海拔地区会有什么变化？请用两句话回答。",
+    "a": "水的沸点随海拔升高而降低，通常每升高 100 米，沸点下降约 0.5℃。",
+    "row": null,
+    "finish": "stop"
+  },
+  {
+    "q": "请把“雨停了”扩写成一句不超过三十字的句子。",
+    "a": "雨停了，天空重新露出了彩虹。",
+    "row": null,
+    "finish": "stop"
+  },
+  {
+    "q": "用 Python 写一个快速排序函数，保留重复元素。只输出代码。",
+    "a": "```python\ndef quick_sort_with_duplicates(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    middle = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quick_sort_with_duplicates(left) + middle + quick_sort_with_duplicates(right)\n```",
+    "row": null,
+    "finish": "stop"
+  }
+]

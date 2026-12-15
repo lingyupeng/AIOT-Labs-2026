@@ -1,0 +1,49 @@
+{
+  "empty": [
+    400,
+    {
+      "error": "请输入文本或上传图片"
+    }
+  ],
+  "txt": [
+    400,
+    {
+      "error": "仅支持 JPG/PNG 格式图片"
+    }
+  ],
+  "big": [
+    400,
+    {
+      "error": "图片大小限制10MB"
+    }
+  ],
+  "text": [
+    200,
+    {
+      "image_size": "small",
+      "response": "一加一等于二。",
+      "response_time": 0.1434
+    }
+  ],
+  "jpg": [
+    200,
+    {
+      "image_size": "small",
+      "response": "这是一张设计简洁的视觉图，包含四个方格，分别展示了红色圆点、绿色三角形、蓝色方块和橙色圆圈，以及“VISION / LAB 05”、“SAMPLE KTP42”等文字。",
+      "response_time": 1.6203
+    }
+  ],
+  "async": [
+    {
+      "status": "processing",
+      "task_id": "92cc3a6936d9408996eec54b0f413242"
+    },
+    {
+      "image_size": "small",
+      "response": "图上有一个标题“VISION / LAB 05”，以及四个图形：四个红色圆点、一个绿色三角形、一个蓝色正方形和一个橙色圆形。",
+      "response_time": 1.3213,
+      "result": "图上有一个标题“VISION / LAB 05”，以及四个图形：四个红色圆点、一个绿色三角形、一个蓝色正方形和一个橙色圆形。",
+      "status": "completed"
+    }
+  ]
+}

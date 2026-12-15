@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验四 · 匿名盲听</title>
+<style>body{max-width:840px;margin:auto;padding:25px;font:16px/1.6 system-ui;background:#f1f5f3;color:#173843}section{border-radius:16px;background:white;margin:14px 0;padding:20px}button,select{background:#11665e;color:white;cursor:pointer;border:0;border-radius:6px;padding:10px;font:inherit}select,input{background:#e1efed;color:#153e44;margin:6px;padding:6px}audio{width:95%;display:block;margin:10px 0}label{white-space:nowrap;margin-right:18px}input{width:100px}</style>
+<h1>实验四 · 匿名盲听</h1>
+<p>戴上耳机，用同一音量听完 A–F。按个人感受从 1（很差）到 5（很好）评分。进入第二轮后显示角色与情绪，第一轮答案会锁定。评分只保存在下载的 CSV 中，刷新页面将清空。</p>
+<label>听众编号 <input id="person" type="number" min="1" max="99" required placeholder="1 至 99"></label>
+<form><main></main><button>锁定第一轮，查看角色与情绪</button></form>
+<script>
+const names=['老陈 · 平静','小甜 · 开心','说书人 · 平静','小甜 · 平静','小甜 · 低落','豆豆 · 平静'],dims=['自然度','语音舒适度','整体偏好','角色贴合','情绪匹配'],clips=[...'ABCDEF']
+const form=document.querySelector('form'),person=document.querySelector('input'),button=document.querySelector('button')
+const rating=n=>'<label>'+n+'<select required><option value="">请选择</option>'+[1,2,3,4,5].map(x=>'<option>'+x+'</option>').join('')+'</select></label>'
+document.querySelector('main').innerHTML=clips.map(x=>'<section><b>音频 '+x+'</b><audio controls src="'+x+'.mp3"></audio>'+dims.slice(0,3).map(rating).join('')+'</section>').join('')
+let stage=1
+form.onsubmit=e=>{
+ e.preventDefault()
+ if(!person.reportValidity())return
+ const rows=[...document.querySelectorAll('section')]
+ if(stage===1){
+  stage=2;person.disabled=true
+  rows.forEach((s,i)=>{
+   s.querySelectorAll('select').forEach(x=>x.disabled=true)
+   s.insertAdjacentHTML('beforeend','<h3>'+names[i]+'</h3>'+dims.slice(3).map(rating).join(''))
+  })
+  button.textContent='下载评分 CSV';scrollTo(0,0);return
+ }
+ const csv=[['听众编号','音频',...dims],...rows.map((s,i)=>[person.value,clips[i],...[...s.querySelectorAll('select')].map(x=>x.value)])].map(r=>r.join(',')).join('\r\n')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='listener-'+person.value+'.csv';a.click()
+}
+</script></html>

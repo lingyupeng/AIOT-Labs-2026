@@ -1,0 +1,12 @@
+baseline [2, 2] [2, 2]
+baseline [2, 1, 2] [1, 2, 2]
+baseline [1] [1]
+baseline [] []
+epoch1 [2, 2] timeout after 1 s
+epoch1 [2, 1, 2] timeout after 1 s
+epoch1 [1] [1]
+epoch1 [] []
+finetuned [2, 2] timeout after 1 s
+finetuned [2, 1, 2] timeout after 1 s
+finetuned [1] [1]
+finetuned [] []

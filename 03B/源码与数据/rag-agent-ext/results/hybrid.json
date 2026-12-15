@@ -1,0 +1,13 @@
+{
+  "question": "llama.cpp 常用启动参数有哪些？",
+  "hits": [
+    "llama.cpp"
+  ],
+  "sources": [
+    "course-1",
+    "course-2",
+    "npm-13960"
+  ],
+  "answer": "llama.cpp 常用启动参数包括：--host 设置监听地址（如 127.0.0.1）、--port 设置端口（如 8080）、-m 选择 GGUF 模型文件、-c 指定上下文长度、-ngl 指定卸载到 GPU 的层数。实验三在 127.0.0.1:8080 运行 Qwen3.5-2B 模型。来源：一跳子图与向量原文。",
+  "seconds": 6.719
+}

@@ -1,0 +1,58 @@
+3.12.16 Device(gpu, 0) {'mlx': '0.32.5', 'mlx-lm': '0.32.2', 'transformers': '5.27.1', 'gguf': '0.19.0'}
+trainable 270336 total 752663360 ratio 0.035917252568266375 ['language_model.model.layers.23.self_attn.o_proj.lora_a', 'language_model.model.layers.23.self_attn.o_proj.lora_b', 'language_model.model.layers.23.mlp.gate_proj.lora_a', 'language_model.model.layers.23.mlp.gate_proj.lora_b', 'language_model.model.layers.23.mlp.down_proj.lora_a', 'language_model.model.layers.23.mlp.down_proj.lora_b', 'language_model.model.layers.23.mlp.up_proj.lora_a', 'language_model.model.layers.23.mlp.up_proj.lora_b']
+raw 48818 eligible 12312
+samples 500 tokens 32634 batch 4 epochs 2 r16 alpha32 dropout 0.05 adamw lr 0.0001
+epoch 1 step 1 loss 2.41529 mean5 2.41529 elapsed 2.23
+epoch 1 step 5 loss 1.80847 mean5 2.47009 elapsed 6.44
+epoch 1 step 10 loss 2.96082 mean5 2.07361 elapsed 11.62
+epoch 1 step 15 loss 2.72138 mean5 2.61272 elapsed 17.28
+epoch 1 step 20 loss 1.82121 mean5 1.99617 elapsed 22.33
+epoch 1 step 25 loss 1.40191 mean5 1.9631 elapsed 28.14
+epoch 1 step 30 loss 2.06958 mean5 2.0653 elapsed 33.84
+epoch 1 step 35 loss 2.78746 mean5 2.38176 elapsed 42.0
+epoch 1 step 40 loss 1.51674 mean5 2.3604 elapsed 48.97
+epoch 1 step 45 loss 2.33567 mean5 2.16339 elapsed 56.93
+epoch 1 step 50 loss 1.79595 mean5 1.70036 elapsed 64.87
+epoch 1 step 55 loss 1.80051 mean5 2.10323 elapsed 85.56
+epoch 1 step 60 loss 1.89607 mean5 1.97887 elapsed 109.13
+epoch 1 step 65 loss 1.35356 mean5 2.20565 elapsed 131.64
+epoch 1 step 70 loss 1.89773 mean5 2.18634 elapsed 149.47
+epoch 1 step 75 loss 2.23187 mean5 2.47192 elapsed 199.81
+epoch 1 step 80 loss 3.25413 mean5 2.53029 elapsed 212.34
+epoch 1 step 85 loss 1.98596 mean5 2.17184 elapsed 221.59
+epoch 1 step 90 loss 2.38136 mean5 2.35208 elapsed 230.45
+epoch 1 step 95 loss 2.31297 mean5 2.37786 elapsed 243.82
+epoch 1 step 100 loss 1.97845 mean5 2.26541 elapsed 251.95
+epoch 1 step 105 loss 2.80538 mean5 2.48441 elapsed 261.21
+epoch 1 step 110 loss 1.29109 mean5 2.03355 elapsed 269.09
+epoch 1 step 115 loss 2.14741 mean5 2.24587 elapsed 275.76
+epoch 1 step 120 loss 2.95846 mean5 2.31133 elapsed 285.19
+epoch 1 step 125 loss 2.87046 mean5 2.05669 elapsed 310.11
+epoch mean 2.2224888229370117 peak GB 2.367449248
+epoch 2 step 1 loss 2.39497 mean5 2.39497 elapsed 311.23
+epoch 2 step 5 loss 1.43973 mean5 1.98924 elapsed 317.19
+epoch 2 step 10 loss 1.71393 mean5 1.78176 elapsed 324.09
+epoch 2 step 15 loss 1.39668 mean5 1.75445 elapsed 330.77
+epoch 2 step 20 loss 2.14988 mean5 2.00345 elapsed 342.99
+epoch 2 step 25 loss 1.733 mean5 1.76613 elapsed 349.61
+epoch 2 step 30 loss 1.84196 mean5 1.77533 elapsed 365.34
+epoch 2 step 35 loss 2.62007 mean5 2.05345 elapsed 375.28
+epoch 2 step 40 loss 2.18887 mean5 2.3103 elapsed 392.41
+epoch 2 step 45 loss 0.68838 mean5 1.81313 elapsed 404.73
+epoch 2 step 50 loss 2.57049 mean5 1.85373 elapsed 417.11
+epoch 2 step 55 loss 2.22721 mean5 1.87583 elapsed 427.05
+epoch 2 step 60 loss 1.65199 mean5 1.75605 elapsed 437.74
+epoch 2 step 65 loss 1.91804 mean5 2.02328 elapsed 443.58
+epoch 2 step 70 loss 1.59494 mean5 2.41986 elapsed 450.48
+epoch 2 step 75 loss 1.07588 mean5 2.08196 elapsed 456.9
+epoch 2 step 80 loss 2.40681 mean5 2.00199 elapsed 468.49
+epoch 2 step 85 loss 1.50898 mean5 1.857 elapsed 476.77
+epoch 2 step 90 loss 2.6439 mean5 2.2217 elapsed 487.58
+epoch 2 step 95 loss 2.25664 mean5 1.80702 elapsed 496.48
+epoch 2 step 100 loss 1.19704 mean5 1.87587 elapsed 502.24
+epoch 2 step 105 loss 1.54822 mean5 2.06421 elapsed 512.53
+epoch 2 step 110 loss 1.59831 mean5 2.0022 elapsed 523.55
+epoch 2 step 115 loss 1.54806 mean5 1.55022 elapsed 534.13
+epoch 2 step 120 loss 2.59146 mean5 1.98916 elapsed 541.76
+epoch 2 step 125 loss 2.30402 mean5 2.3035 elapsed 552.58
+epoch mean 1.9572321853637695 peak GB 2.367498464

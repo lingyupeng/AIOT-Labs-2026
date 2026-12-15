@@ -1,0 +1,43 @@
+{
+  "voice": [
+    {
+      "reference": "请问北京是哪个国家的首都",
+      "recognized": "请问北京市哪个国家的首都",
+      "reply": "北京是中国的首都，不是国家的首都。",
+      "duration": 3.47425,
+      "recognition": 719,
+      "model": 274,
+      "tts": 603,
+      "server_total": 1596,
+      "browser_total": 1614
+    },
+    {
+      "reference": "请简单介绍一下语音识别",
+      "recognized": "请简单介绍一下语音识别",
+      "reply": "语音识别就是让电脑听懂你说的话，把声音转换成文字。比如你喊“你好”，它就能自动变成“你好”并做出回应。",
+      "duration": 10.3705,
+      "recognition": 680,
+      "model": 679,
+      "tts": 640,
+      "server_total": 1999,
+      "browser_total": 2022
+    },
+    {
+      "reference": "请说出一年里的四个季节",
+      "recognized": "请说出一年里的四个季节",
+      "reply": "一年有春、夏、秋、冬四个季节。\n春天温暖，夏天炎热，秋天凉爽，冬天寒冷。",
+      "duration": 8.986,
+      "recognition": 671,
+      "model": 567,
+      "tts": 652,
+      "server_total": 1889,
+      "browser_total": 1908
+    }
+  ],
+  "text": "春天是万物复苏、百花盛开的季节。",
+  "websocket": "websocket",
+  "history": true,
+  "permission": "麦克风权限被拒绝，可以继续输入文字。",
+  "mobile": "390 CSS px，无横向溢出",
+  "offline": "模型未连接"
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>声室 · 本地语音对话</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script defer src="{{ url_for('static', filename='js/socket.io.min.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">声室 <span>本地语音对话</span></a>
+    <span id="connection" class="connection" role="status">正在连接</span>
+  </header>
+  <main>
+    <aside class="controls" aria-label="角色与音频设置">
+      <div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <h1>语音对话</h1>
+      <p>选一个角色，然后说话或输入文字。</p>
+      <div class="settings">
+        <label for="persona">角色</label>
+        <select id="persona">
+          {% for key, role in roles.items() %}
+          <option value="{{ key }}"{% if key == default_role %} selected{% endif %}>{{ role.name }} · {{ role.description }}</option>
+          {% endfor %}
+        </select>
+        <label for="emotion">情绪</label>
+        <select id="emotion">
+          <option value="auto">自动识别回复情绪</option>
+          {% for key, label in emotions.items() %}
+          <option value="{{ key }}">{{ label }}</option>
+          {% endfor %}
+        </select>
+        <button type="button" id="preview">试听当前角色</button>
+        <div id="preview-result" class="preview-result" aria-live="polite"></div>
+        <label for="rate">合成语速 <output id="rate-label">175</output></label>
+        <input id="rate" type="range" min="100" max="260" value="175" aria-label="合成语速">
+        <label for="volume">播放音量 <output id="volume-label">80%</output></label>
+        <input id="volume" type="range" min="0" max="100" value="80" aria-label="播放音量">
+        <label class="auto"><input id="autoplay" type="checkbox" checked> 自动播放回复</label>
+      </div>
+    </aside>
+    <section class="dialogue" aria-labelledby="conversation-title">
+      <div class="dialogue-header">
+        <h2 id="conversation-title">当前对话</h2>
+        <button id="reset" type="button">新对话</button>
+      </div>
+      <div id="messages" class="messages" role="log" aria-live="polite"></div>
+      <div id="feedback" class="feedback" role="status"></div>
+      <form id="compose">
+        <button type="button" id="record" class="record" aria-pressed="false">录音</button>
+        <input id="message" aria-label="输入消息" placeholder="输入消息…" maxlength="1000" autocomplete="off">
+        <button id="send" type="submit">发送</button>
+      </form>
+    </section>
+  </main>
+  <script type="application/json" id="persona-config">{{ roles | tojson }}</script>
+</body>
+</html>

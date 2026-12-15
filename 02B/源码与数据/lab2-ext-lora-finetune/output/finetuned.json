@@ -1,0 +1,50 @@
+[
+  {
+    "q": "你好，请用一句话介绍你自己。",
+    "a": "我是一个人工智能助手，由阿里巴巴集团旗下的通义实验室研发，能够为您提供帮助。",
+    "row": null,
+    "finish": "stop"
+  },
+  {
+    "q": "提供0.25%的十进制等价值。",
+    "a": "0.25% 等于 0.0025。",
+    "row": 20,
+    "finish": "stop"
+  },
+  {
+    "q": "分类给定的动物列表。\n输入：大象，蜘蛛，奶牛。",
+    "a": "输出：大象，奶牛。蜘蛛属于昆虫。",
+    "row": 12,
+    "finish": "stop"
+  },
+  {
+    "q": "给定一个国家列表，查找它们各自的首都。\n输入：波兰，德国",
+    "a": "输出：波兰的首都是华沙，德国的首都是柏林。",
+    "row": 84,
+    "finish": "stop"
+  },
+  {
+    "q": "嗨，只是想让您知道我已经收到演示文稿了！ \n（改为更正式的语气）",
+    "a": "您好，很抱歉打扰了。您提供的演示文稿内容，我已收到。",
+    "row": 26,
+    "finish": "stop"
+  },
+  {
+    "q": "水的沸点是多少？高海拔地区会有什么变化？请用两句话回答。",
+    "a": "水的沸点随气压降低而下降，海拔越高，大气压越低，水的沸点越低。",
+    "row": null,
+    "finish": "stop"
+  },
+  {
+    "q": "请把“雨停了”扩写成一句不超过三十字的句子。",
+    "a": "雨停了，天空变得晴朗。",
+    "row": null,
+    "finish": "stop"
+  },
+  {
+    "q": "用 Python 写一个快速排序函数，保留重复元素。只输出代码。",
+    "a": "def quick_sort(arr, left, right):\n    if left >= right:\n        return\n    pivot = arr[left]\n    i = left\n    j = right\n    \n    while i < j:\n        while arr[i] < pivot:\n            i += 1\n        while arr[j] > pivot:\n            j -= 1\n        if i < j:\n            arr[i], arr[j] = arr[j], arr[i]\n            left, right = i, j\n    quick_sort(arr, left, j)\n    quick_sort(arr, j, right)",
+    "row": null,
+    "finish": "stop"
+  }
+]

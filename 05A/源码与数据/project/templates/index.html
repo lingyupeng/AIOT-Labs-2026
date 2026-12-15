@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>见微 · 视觉问答实验室</title><link rel="stylesheet" href="/static/style.css">
+<header><div><b class="logo">◩</b> 见微 <span>视觉问答实验室</span></div><small>●　Qwen3-VL 2B　 /　 本地推理</small></header>
+<main><div class="title"><div><small>MULTIMODAL STUDIO　 /　 05</small><h1>从一张图开始提问</h1></div><button id="sample">载入实验图 ↗</button></div>
+<div class="grid"><section><h2>图像输入 <label class="link" for="file">选择图片 ＋</label></h2>
+<input type="file" id="file" accept="image/png,image/jpeg" hidden>
+<label class="photo" for="file"><img id="pic" hidden alt="输入图像"><span id="empty">点击上传 JPG 或 PNG<br><small>文件大小不超过 10 MB</small></span></label>
+<div class="line"><small id="info">支持纯文本提问</small><button id="clear">移除图片</button></div>
+<div class="line"><b>输入尺寸</b><select id="size"><option value="tiny">Tiny · 250</option><option selected value="small">Small · 512</option><option value="medium">Medium · 768</option><option value="large">Large · 1024</option></select></div></section>
+<div><section><h2>提出问题 <button id="mic">◉　开始录音</button></h2>
+<textarea id="q" placeholder="输入问题，或录音后检查转写内容…"></textarea>
+<div class="line"><label><input id="agent" type="checkbox"> 视觉 Agent</label><button class="primary" id="go">发送问题　↑</button></div></section>
+<section id="output"><h2>模型回答 <small id="clock"></small></h2><div id="answer" aria-live="polite">回答将显示在这里。</div><div id="trace"></div></section></div></div></main>
+<script src="/static/script.js"></script></html>

@@ -1,0 +1,1 @@
+本地推理。llama.cpp 的 llama-server 常用启动参数包括 -m 选择 GGUF 模型文件，--host 设置监听地址，--port 设置端口，-c 指定上下文长度，-ngl 指定卸载到 GPU 的层数。实验三在 127.0.0.1:8080 运行 Qwen3.5-2B，通过 /v1/chat/completions 生成回答。

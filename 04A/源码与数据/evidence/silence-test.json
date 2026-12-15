@@ -1,0 +1,11 @@
+[
+  {
+    "name": "process_error",
+    "args": [
+      {
+        "message": "没有检测到明显语音，请靠近麦克风后重试。"
+      }
+    ],
+    "namespace": "/"
+  }
+]

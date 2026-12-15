@@ -1,0 +1,60 @@
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [09/Dec/2026 21:43:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:43:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:43:53] "GET /static/js/socket.io.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:43:53] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:43:53] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:43:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [09/Dec/2026 21:43:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:43:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:43:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [09/Dec/2026 21:44:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:12] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:12] "GET /static/js/socket.io.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:12] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [09/Dec/2026 21:44:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [09/Dec/2026 21:44:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:44:49] "GET /health HTTP/1.1" 200 -
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [09/Dec/2026 21:46:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "GET /static/js/socket.io.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "[36mGET /static/js/socket.io.min.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [09/Dec/2026 21:46:07] "GET /health HTTP/1.1" 200 -
